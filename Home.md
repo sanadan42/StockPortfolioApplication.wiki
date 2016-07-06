@@ -1,10 +1,3 @@
-# Project To do List
+# Stock Portfolio
 
-Adding the account balance calculations highlighted the fact that a number of transactions for accounts are missing
-
-- [ ] - gggggg
-- [ ] - create a method for handling DRIP
-- [ ] - add DRIP transactions for RRSP account
-- [ ] - validate all transaction details for RRSP
-- [ ] - validate all transaction details for Personal
-- [ ] - validate all transaction details for Corporate
+This is my first attempt managing a project within Github. So far I like it, but I'm not sure I'm doing things "properly".
